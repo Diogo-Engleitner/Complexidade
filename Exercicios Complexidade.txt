@@ -1,0 +1,51 @@
+Exercicios Complexidade
+
+1.
+a) É a velocidade de execução de um algoritmo.
+
+b) velocidade do processador, placa de vídeo, rede, espaço de memoria.
+
+c) Processador e placa de vídeo.
+
+d) Tempo de execução.
+
+e)Big O, Gamma, Thetha.
+
+
+
+2.
+A notação Big O é quando se imagina o pior caso teste do seu algoritmo, o maximo de recursos que ele pode usar, para assim julgar o quão eficiente ele esta. 
+
+3.
+Da linha 3 até a 5 ele é Big O(n) Linear, Da linha 6 até a 20 é Big O(n^2) quadrática, e da linha 10 a 12 é Big O(n) linear.
+
+4.
+
+#include <cmath>
+#include <iostream>
+#include <iomanip>
+
+using namespace std;
+
+int main()
+{
+    int n,v;
+    cin >> n >> v;
+	int A[n],i;
+    
+	for(i=0; i<n; i++)
+	{
+		cin >> A[i];
+	}
+	i=0;
+	while(A[i] != v)
+	{
+	    i++
+	 if(A[i] == v )
+	 {
+	     cout << "V esta no conjunto." << endl;
+	     exit;
+	 }
+	}
+	cout << "-1" << endl;
+}
